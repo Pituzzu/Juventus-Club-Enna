@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="http://palestralc.altervista.org/img/FAN_BLACK_ENNA.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juventus Official Fan Club Enna</title>
+    <meta name="description" content="Juventus Official Fan Club Enna. Sito ufficiale del club: news, tesseramento, eventi e passione bianconera." />
+    <meta name="keywords" content="Juventus, Enna, Fan Club, JOFC, Calcio, Serie A, Tifosi, Bianconeri" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Juventus Official Fan Club Enna" />
+    <meta property="og:description" content="Juventus Official Fan Club Enna. Il punto di riferimento per i tifosi bianconeri a Enna." />
+    <meta property="og:image" content="http://palestralc.altervista.org/img/FAN_BLACK_ENNA.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Juventus Official Fan Club Enna" />
+    <meta property="twitter:description" content="Juventus Official Fan Club Enna. Il punto di riferimento per i tifosi bianconeri a Enna." />
+    <meta property="twitter:image" content="http://palestralc.altervista.org/img/FAN_BLACK_ENNA.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              juve: {
+                black: '#000000',
+                white: '#FFFFFF',
+                gold: '#ff2850',
+                gray: '#F5F5F5',
+                darkgray: '#1A1A1A'
+              }
+            },
+            fontFamily: {
+              sans: ['Roboto', 'sans-serif'],
+              display: ['Oswald', 'sans-serif'],
+            },
+            animation: {
+              marquee: 'marquee 100s linear infinite',
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+              'fade-in': 'fadeIn 1.2s ease-out forwards',
+            },
+            keyframes: {
+              marquee: {
+                '0%': { transform: 'translateX(0%)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #000000;
+        color: #ffffff;
+      }
+      .juve-clip {
+        clip-path: polygon(0 0, 100% 0, 100% 85%, 50% 100%, 0 85%);
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333; 
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ff2850; 
+      }
+
+      /* Utilità per delay animazioni */
+      .animation-delay-300 { animation-delay: 300ms; }
+      .animation-delay-500 { animation-delay: 500ms; }
+      .animation-delay-800 { animation-delay: 800ms; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
