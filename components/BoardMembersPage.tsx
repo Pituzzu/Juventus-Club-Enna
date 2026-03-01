@@ -68,7 +68,12 @@ const BOTTOM_BOARD: Member[] = [
     image: PLACEHOLDER_IMAGE 
   },
   { name: "Enzo Chiolo", role: "CONSIGLIERE", image: PLACEHOLDER_IMAGE },
-  { name: "Giancarlo Arena", role: "CONSIGLIERE", image: PLACEHOLDER_IMAGE },
+  { 
+    name: "Giancarlo Arena", 
+    role: "CONSIGLIERE", 
+    image: "http://avid3952177.altervista.org/img/Direttivo/Giancarlo_Arena.png",
+    noGrayscale: true 
+  },
 ];
 
 const AUDITORS = [

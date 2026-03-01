@@ -1,7 +1,7 @@
 
 import { Member } from "../types";
 
-const MEMBERS_KEY = "jofc_enna_members_v1";
+const MEMBERS_KEY = "jofc_enna_members_v2";
 
 // Lista iniziale basata sui dati forniti
 const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
@@ -10,7 +10,7 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Ferro Mattia" },
   { name: "Di Bella Ugo" },
   { name: "Lombardo Luciano" },
-  { name: "Lombardo Mirko" },
+  { name: "Lombardo Mirko", birthDate: "2001-03-21" },
   { name: "Andolina Luca" },
   { name: "Bertino Salvatore" },
   { name: "Vullo Salvatore" },
@@ -36,7 +36,7 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Di Marco Giuseppe" },
   { name: "Di Marco Salvatore" },
   { name: "Taormina David" },
-  { name: "Passalacqua Raffaele" },
+  { name: "Passalacqua Raffaele", birthDate: "1980-03-24" },
   { name: "Sicurezza Paolo" },
   { name: "Sicurezza Fsco Paolo" },
   { name: "Sicurezza Marco" },
@@ -80,7 +80,7 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Rivoli Mario" },
   { name: "Laiosa Valerio" },
   { name: "Oglialoro Giulia" },
-  { name: "Canerini Calogero" },
+  { name: "Canerini Calogero", birthDate: "1964-03-01" },
   { name: "Di Fede Maria Concetta" },
   { name: "Nicosia Gaetano" },
   { name: "Calì Giulia" },
@@ -105,7 +105,7 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Agozzino Silvestro" },
   { name: "Acciaro Giuseppe" },
   { name: "Fileccia Samuele" },
-  { name: "Cimino Gaetano" },
+  { name: "Cimino Gaetano", birthDate: "1991-03-01" },
   { name: "Morgano Giuseppe" },
   { name: "Severino Paolo" },
   { name: "Serra Pierluigi" },
@@ -117,7 +117,7 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Testaì Giuseppe" },
   { name: "Vitale Giuseppe" },
   { name: "Billanti Samuel Mario" },
-  { name: "Rimoldi Manuel" },
+  { name: "Rimoldi Manuel", birthDate: "2000-03-27" },
   { name: "Cucco Stefano" },
   { name: "Ragona Vincenzo" },
   { name: "Ragona Mattia" },
@@ -146,7 +146,7 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Calì Christian" },
   { name: "Placenti Simona" },
   { name: "Gervasi Alessandro" },
-  { name: "Greca Roberto" },
+  { name: "Greca Roberto", birthDate: "1990-03-31" },
   { name: "Ciccio Salvatore" },
   { name: "Alaimo Davide" },
   { name: "Contraffatto Federico" },
@@ -160,7 +160,7 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Giunta Danilo Orazio" },
   { name: "Rossignolo Sebastiano" },
   { name: "Farina Salvatore Luca" },
-  { name: "Giannone Calogero" },
+  { name: "Giannone Calogero", birthDate: "1977-03-03" },
   { name: "Giannone Samuele" },
   { name: "Palmeri Maurizio", birthDate: "1955-02-28" },
   { name: "Di Prima Giuseppe" },
@@ -189,7 +189,7 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Tchouyo Yakam Ivan Francesco" },
   { name: "La Delia Carmelo" },
   { name: "La Delia Giuseppe" },
-  { name: "Micali Matteo" },
+  { name: "Micali Matteo", birthDate: "2020-03-14" },
   { name: "Sgrò Francesco Lucio" },
   { name: "Sgrò Leonardo" },
   { name: "Schembri Rosaria" },
@@ -197,10 +197,10 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Campanile Eleonora Maria" },
   { name: "Vigni Antonino" },
   { name: "Greco Giuseppe" },
-  { name: "Napoli Matteo" },
+  { name: "Napoli Matteo", birthDate: "2007-03-17" },
   { name: "Librizzi Daniele" },
   { name: "Barreca Danilo" },
-  { name: "Buscemi Davide" },
+  { name: "Buscemi Davide", birthDate: "2003-03-18" },
   { name: "Di Dio Randazzo Stefano" },
   { name: "Di Dio Randazzo Andrea" },
   { name: "Di Dio Randazzo Francesco" },
@@ -211,7 +211,8 @@ const INITIAL_MEMBERS_DATA: {name: string, birthDate?: string}[] = [
   { name: "Buscemi Biagio" },
   { name: "Timpanaro Siria Antonia" },
   { name: "Lunardo Vincenzo" },
-  { name: "Merulla Pamela" }
+  { name: "Merulla Pamela" },
+  { name: "Ambra Luca", birthDate: "1987-03-05" }
 ];
 
 export const getMembers = (): Member[] => {
